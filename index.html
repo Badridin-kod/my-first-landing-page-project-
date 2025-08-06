@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курс английского за 3 месяца</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Шапка -->
+        <header>
+            <h1>Хотите выучить английский за 3 месяца?</h1>
+            <p class="subtitle">Наш курс поможет заговорить свободно без зубрежки!</p>
+        </header>
+
+        <!-- Основной контент -->
+        <main>
+            <img src="english.jpg" alt="Курс английского" class="hero-image">
+
+            <div class="benefits">
+                <h2>Почему наш курс?</h2>
+                <ul>
+                    <li>✅ Бесплатный пробный урок</li>
+                    <li>✅ Личный преподаватель</li>
+                    <li>✅ Гарантия результата</li>
+                </ul>
+            </div>
+
+            <button class="cta-button">Оставить заявку</button>
+
+            <div class="form-section">
+                <h2>Запишитесь сейчас!</h2>
+                <form>
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш email" required>
+                    <input type="tel" placeholder="Ваш телефон">
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+
+              <div class="app-container">
+        <!-- Модальное окно -->
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <div class="modal-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Спасибо за ваш отзыв! 😊</h3>
+                <p>Ваше мнение очень важно для нас</p>
+                <button id="modal-ok">Понятно</button>
+            </div>
+        </div>
+
+        <!-- Основной контент -->
+        <main>
+            <header class="page-header">
+                <h1><i class="fas fa-comment-alt"></i> Отзывы наших учеников</h1>
+                <p>Что говорят о нашем курсе</p>
+            </header>
+
+            <div class="reviews-grid" id="reviewsContainer">
+                <!-- Пример отзыва -->
+                <div class="review-card">
+                    <div class="review-text">
+                        <p>"После курса я смог устроиться в международную компанию!"</p>
+                    </div>
+                    <div class="review-footer">
+                        <div class="review-author">
+                            <span class="author-name">Иван, 28 лет</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-date">2 августа 2025</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма отзыва -->
+            <div class="review-form">
+                <h2><i class="fas fa-pencil-alt"></i> Оставьте ваш отзыв</h2>
+                <form id="reviewForm">
+                    <div class="form-group">
+                        <input type="text" id="userName" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="userRating" required>
+                            <option value="" disabled selected>Ваша оценка</option>
+                            <option value="5">Отлично (5/5)</option>
+                            <option value="4">Хорошо (4/5)</option>
+                            <option value="3">Удовлетворительно (3/5)</option>
+                            <option value="2">Плохо (2/5)</option>
+                            <option value="1">Ужасно (1/5)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="userReview" placeholder="Поделитесь вашим опытом..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Отправить отзыв
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
